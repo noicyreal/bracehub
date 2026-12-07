@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://luaguard.noic.fun/loader/s/scr_8232d8dfafe1533a"))()
+loadstring(game:HttpGet("https://robloxscripts.com/raw/murder-mystery-2-auto-farm-mm2-keyless?src=api"))()
